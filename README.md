@@ -62,3 +62,4 @@ Build a small eval set of real queries on day one, before tuning anything. Twent
 Supabase Vector runs on Supabase and Postgres with the pgvector extension. Supabase, Postgres, and pgvector are trademarks of their respective owners. Query behavior and index options depend on your Supabase project version and plan.
 
 <!-- m:81db213b77 -->
+
